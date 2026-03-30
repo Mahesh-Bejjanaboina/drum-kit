@@ -1,0 +1,75 @@
+body {
+  background: #1b2033;
+  text-align: center;
+}
+h1 {
+  color: #ffffff;
+  font-size: 5rem;
+  padding: 6% 0;
+}
+p {
+  margin-top: 12%;
+  color: #ffffff;
+  font-size: 10px;
+}
+button {
+  border: 10px solid #393d4e;
+  border-radius: 15px;
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 2rem;
+  margin: 1rem;
+  color: #910000;
+  background: #ffffff;
+  cursor: pointer;
+}
+.w {
+  background-image: url("images/band.png");
+  position: relative;
+  background-size: cover;
+  width: 100px;
+  height: auto;
+}
+.a {
+  background-image: url("images/snare.png");
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  width: 100px;
+  height: auto;
+}
+.s {
+  background-image: url("images/tish.png");
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  width: 100px;
+  height: auto;
+}
+.d {
+  background-image: url("images/bass.png");
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  width: 100px;
+  height: auto;
+}
+.j {
+  background-image: url("images/plate.png");
+}
+.k {
+  background-image: url("images/joke-drum.png");
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  width: 100px;
+  height: auto;
+}
+.l {
+  background-image: url("images/shaker.png");
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  width: 100px;
+  height: auto;
+}
